@@ -1,6 +1,9 @@
 # Project Overview
-### Open `Report.pdf` for more details 
-Logistic-regression solution for the EPFL Machine Learning course project. The objective is to predict chronic heart disease labels from the 2015 BRFSS health survey. Because the positive class is rare, the pipeline emphasises careful preprocessing, class balancing, and tuned decision thresholds to maximise F1-score while keeping the model interpretable.
+
+## Paper
+
+📄 **[idk](./Report.pdf)**
+Pierre Bernadet, Alexandre Potocnik, Julie Michallat — Group 44, EE-559: Deep Learning, 2026.
 
 ## Goal, Data, and Modelling Choices
 - **Goal** – Build a reliable classifier that can be submitted to the course leaderboard while remaining explainable.
