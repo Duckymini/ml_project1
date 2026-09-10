@@ -1,9 +1,7 @@
 # Project Overview
 
-## Paper
-
-📄 **[idk](./Report.pdf)**
-Pierre Bernadet, Alexandre Potocnik, Julie Michallat — Group 44, EE-559: Deep Learning, 2026.
+📄 **[Paper](./Report.pdf)**
+Pierre Bernadet, Alexandre Potocnik, Armelle Chritin
 
 ## Goal, Data, and Modelling Choices
 - **Goal** – Build a reliable classifier that can be submitted to the course leaderboard while remaining explainable.
